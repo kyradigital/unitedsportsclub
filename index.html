@@ -856,10 +856,11 @@ async function doGuest() {
   clearErr('loginErr');
   const btn = document.getElementById('guestBtn');
   btn.disabled = true;
-  const { data, error } = await sb.auth.signInAnonymously({ options: { data: { first_name: 'Guest' } } });
+  // Shared testing account (free guest pass). Remove before launch.
+  const { data, error } = await sb.auth.signInWithPassword({ email: 'guest@unitedsportsclub.org', password: 'USC-guest-rXhtLTmGiGPv' });
   btn.disabled = false;
   if (error) {
-    showErr('loginErr', /disabled/i.test(error.message) ? 'Guest login is switched off right now.' : "Couldn't log in as guest. Please try again.");
+    showErr('loginErr', "Couldn't log in as guest. Please try again.");
     return;
   }
   await loadDashboard(data.user);
