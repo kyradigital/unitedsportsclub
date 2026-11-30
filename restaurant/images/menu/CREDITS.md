@@ -29,3 +29,8 @@ Food category photos from Wikimedia Commons, used under their free licences.
 | extras-koroga-menu | [Chicken Karahi in Pakistan.jpg](https://commons.wikimedia.org/wiki/File:Chicken_Karahi_in_Pakistan.jpg) | CC BY-SA 4.0 | see file page |
 
 Banner photos (CC0): Padel Court in Nsambya (Samson Ssemakadde); Anfield stadium in May 2024 (FYI2023); Chicken Cop Kebab Platter (Lavash). Club crests are trademarks of their clubs.
+
+Padel booking photos (padel/images), cut out from Wikimedia Commons originals:
+- coke.webp: "Coca Cola glass bottle transparent.png", CC BY-SA 3.0 (see file page for author)
+- racket.webp: "Padel-Pala-Paddle-パデル-ラケット.jpg", CC BY-SA 4.0 (background removed)
+- balls.webp: from "Padel rackets and balls.jpg", CC BY 2.0 (ball cut out and repeated)

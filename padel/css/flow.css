@@ -495,3 +495,13 @@ small.muted { color: var(--muted); font-weight: 500; }
 .offer-chips .chips-photo { width: 110px; height: auto; filter: drop-shadow(0 12px 14px rgba(0,0,0,.55)); animation: popUp .7s var(--ease) both; animation-delay: .45s; }
 .offer-chips .chips-photo + .chips-photo { margin-left: -46px; margin-bottom: -10px; animation-delay: .55s; }
 @media (max-width: 380px) { .offer-chips .chips-photo { width: 88px; } .offer-chips .chips-photo + .chips-photo { margin-left: -38px; } }
+
+/* Real product photos */
+.gear-photo { height: 100%; width: auto; max-width: 100%; object-fit: contain; }
+.gear-photo.balls { height: auto; width: auto; max-width: 100%; max-height: 100%; }
+.gear-card:first-child .gear-photo { animation: sway 4s ease-in-out 1s infinite; transform-origin: 50% 90%; }
+.offer-bottles .cola-photo { height: 170px; width: auto; filter: drop-shadow(0 10px 12px rgba(0,0,0,.5)); animation: popUp .7s var(--ease) both; margin: 0 -6px; }
+.offer-bottles .cola-photo:nth-child(2) { animation-delay: .1s; height: 182px; } .offer-bottles .cola-photo:nth-child(3) { animation-delay: .2s; height: 182px; } .offer-bottles .cola-photo:nth-child(4) { animation-delay: .3s; }
+@media (max-width: 380px) { .offer-bottles .cola-photo { height: 140px; } .offer-bottles .cola-photo:nth-child(2), .offer-bottles .cola-photo:nth-child(3) { height: 150px; } }
+.offer-chips .chips-photo { width: 150px; } .offer-chips .chips-photo + .chips-photo { margin-left: -70px; }
+@media (max-width: 420px) { .offer-chips .chips-photo { width: 112px; } .offer-chips .chips-photo + .chips-photo { margin-left: -54px; } }

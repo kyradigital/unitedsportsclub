@@ -398,7 +398,10 @@ const ART = {
 };
 
 /* ---------- Gear (racket & ball hire) ---------- */
-const gearArt = h => /ball/i.test(h.key) ? (state.sport === 'pickleball' ? ART.pballs : ART.balls) : (state.sport === 'pickleball' ? ART.paddle : ART.racket);
+/* Padel uses real photos (padel/images, credits in restaurant/images/menu/CREDITS.md); pickleball keeps the drawings */
+const gearArt = h => /ball/i.test(h.key)
+  ? (state.sport === 'pickleball' ? ART.pballs : '<img src="images/balls.webp" alt="Padel balls" class="gear-photo balls"/>')
+  : (state.sport === 'pickleball' ? ART.paddle : '<img src="images/racket.webp" alt="Padel racket" class="gear-photo"/>');
 function gearListHTML() {
   return hireItems().map((h, k) => { const q = state.hire[h.key] || 0; return `
     <div class="gear-card${q ? ' on' : ''}" style="--i:${k}">
@@ -428,7 +431,7 @@ function drinksHTML() {
     <div class="stage-body narrow">
       <div class="offer">
         <div class="offer-art">
-          <div class="offer-bottles">${ART.cola}${ART.cola}${ART.cola}${ART.cola}</div>
+          <div class="offer-bottles">${[0, 1, 2, 3].map(k => `<img src="images/coke.webp" alt="${k ? '' : 'Coca-Cola bottle'}" class="cola-photo"/>`).join('')}</div>
           <div class="offer-chips"><img src="../restaurant/images/chips.webp" alt="Chips" class="chips-photo"/><img src="../restaurant/images/chips.webp" alt="" class="chips-photo"/></div>
         </div>
         <span class="offer-tag">OFFER</span>
